@@ -1,34 +1,48 @@
 # WordPress XML-RPC Brute Force Tool
 
-🚀 High-Performance WordPress XML-RPC Brute Forcer
+High-performance brute force tool designed for testing authentication weaknesses in WordPress installations via the XML-RPC interface.
 
-A multi-threaded, high-speed brute force tool designed specifically for testing WordPress XML-RPC authentication vulnerabilities. This tool leverages parallel processing to achieve maximum attack speed while maintaining stability and efficient memory usage.
-🔥 Key Features:
+The tool focuses on speed, stability, and controlled resource usage. It leverages parallel processing to efficiently test large credential sets while maintaining predictable behavior under load.
 
-  - Ultra-fast parallel processing (up to 500 concurrent threads)
+---
 
-  - Memory-efficient design - processes large wordlists without loading everything into RAM
+## Features
 
-  - Real-time statistics - shows attempts per second, progress, and queue status
+- High-speed parallel execution with configurable concurrency (up to 500 threads)
+- Memory-efficient wordlist handling (stream-based processing without loading full lists into memory)
+- Real-time statistics:
+  - Attempts per second
+  - Progress tracking
+  - Queue status monitoring
+- Dual execution modes:
+  - Producer–Consumer mode for improved stability
+  - Simple mode for maximum throughput
+- Connection timeout and error handling
+- Automatic logging of discovered valid credentials
 
-  - Dual operation modes - Producer-Consumer for stability, Simple mode for speed
+---
 
-  - Connection timeout management - handles network issues gracefully
+## Performance
 
-  - Results logging - automatically saves found credentials to file
+- Sustained rates of 150+ authentication attempts per second on average systems
+- Stable operation with large wordlists when properly configured
+- Queue-based workload management to prevent system overload
 
-📊 Performance:
+---
 
-   - 150+ passwords per second on average systems
+## Intended Use / Legal Notice
 
-   - Zero memory crashes with proper configuration
+This tool is intended exclusively for:
 
-   - Smart queue system prevents system overload
+- Authorized security testing
+- Educational and research purposes
+- Penetration testing of systems you own or have explicit permission to test
 
-🛡️ Legal & Ethical Use:
+Any unauthorized use against third-party systems may be illegal and is strictly discouraged.
 
-   - ONLY for authorized security testing
+---
 
-   - Educational purposes and legitimate penetration testing
+## Disclaimer
 
-   - Testing your own systems or systems you have explicit permission to test
+This project is provided for educational and research purposes only.  
+The author assumes no responsibility for misuse or damage caused by this tool.
